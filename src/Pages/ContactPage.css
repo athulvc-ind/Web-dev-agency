@@ -1,0 +1,145 @@
+.contact-page {
+  --contact-accent: #a3e635;
+  min-height: 65vh;
+  padding: 82px max(7vw, 24px) 96px;
+  background: #191919;
+  color: #f5f5f0;
+}
+
+.contact-page-intro,
+.contact-page-content {
+  max-width: 1120px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.contact-page-intro {
+  max-width: 780px;
+  margin-bottom: 60px;
+}
+
+.contact-page-eyebrow {
+  margin: 0 0 16px;
+  color: var(--contact-accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.contact-page-intro h1 {
+  margin: 0;
+  font-size: clamp(2.7rem, 6vw, 5.25rem);
+  letter-spacing: -0.055em;
+  line-height: 1.03;
+}
+
+.contact-page-intro > p:last-child {
+  max-width: 600px;
+  margin: 24px 0 0;
+  color: #b7b7b1;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.contact-page-content {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(320px, 1fr);
+  gap: clamp(40px, 8vw, 120px);
+  padding-top: 40px;
+  border-top: 1px solid #414141;
+}
+
+.contact-page-aside {
+  max-width: 390px;
+}
+
+.contact-page-mark {
+  color: var(--contact-accent);
+  font-size: 2rem;
+}
+
+.contact-page-aside h2 {
+  margin: 20px 0 12px;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  letter-spacing: -0.04em;
+  line-height: 1.15;
+}
+
+.contact-page-aside p {
+  color: #a8a8a2;
+  line-height: 1.75;
+}
+
+.contact-page-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-page-form label {
+  margin: 0 0 8px;
+  color: #e7e7e2;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.contact-page-form input,
+.contact-page-form textarea {
+  width: 100%;
+  margin: 0 0 22px;
+  padding: 14px 15px;
+  border: 1px solid #414141;
+  border-radius: 4px;
+  outline: none;
+  background: #222;
+  color: #f5f5f0;
+  font: inherit;
+}
+
+.contact-page-form input:focus,
+.contact-page-form textarea:focus {
+  border-color: var(--contact-accent);
+}
+
+.contact-page-form input::placeholder,
+.contact-page-form textarea::placeholder {
+  color: #85857f;
+}
+
+.contact-page-form textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.contact-page-form button {
+  display: inline-flex;
+  align-self: flex-start;
+  align-items: center;
+  gap: 14px;
+  border-radius: 4px;
+  background: var(--contact-accent);
+  color: #191919;
+  font-weight: 700;
+}
+
+.contact-page-form button:hover {
+  background: #b8f365;
+}
+
+.contact-page-notice {
+  min-height: 1.5em;
+  margin: 14px 0 0;
+  color: #ffd479;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 700px) {
+  .contact-page {
+    padding-top: 54px;
+  }
+
+  .contact-page-content {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}

@@ -1,0 +1,133 @@
+.services-page {
+  --services-accent: #a3e635;
+  min-height: 65vh;
+  padding: 82px max(7vw, 24px) 96px;
+  background: #191919;
+  color: #f5f5f0;
+}
+
+.services-page-header,
+.services-page-list,
+.services-page-cta {
+  max-width: 1120px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.services-page-header {
+  max-width: 780px;
+  margin-bottom: 64px;
+}
+
+.services-page-eyebrow {
+  margin: 0 0 16px;
+  color: var(--services-accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.services-page-header h1 {
+  margin: 0;
+  font-size: clamp(2.7rem, 6vw, 5.25rem);
+  letter-spacing: -0.055em;
+  line-height: 1.03;
+}
+
+.services-page-intro {
+  max-width: 620px;
+  margin: 24px 0 0;
+  color: #b7b7b1;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.services-page-card {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr) 32px;
+  gap: 24px;
+  align-items: start;
+  padding: 30px 0;
+  border-top: 1px solid #414141;
+}
+
+.services-page-card:last-child {
+  border-bottom: 1px solid #414141;
+}
+
+.services-page-number {
+  padding-top: 6px;
+  color: var(--services-accent);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.services-page-card h2 {
+  margin: 0;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  letter-spacing: -0.035em;
+}
+
+.services-page-card p {
+  max-width: 620px;
+  margin: 10px 0 14px;
+  color: #b7b7b1;
+  line-height: 1.7;
+}
+
+.services-page-detail {
+  color: #85857f;
+  font-size: 0.82rem;
+}
+
+.services-page-arrow {
+  color: var(--services-accent);
+  font-size: 1.35rem;
+}
+
+.services-page-cta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-top: 90px;
+  padding: 32px;
+  background: #242424;
+}
+
+.services-page-cta .services-page-eyebrow {
+  margin-bottom: 8px;
+}
+
+.services-page-cta h2 {
+  margin: 0;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.services-page-cta a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex: 0 0 auto;
+  color: var(--services-accent);
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .services-page {
+    padding-top: 54px;
+  }
+
+  .services-page-card {
+    grid-template-columns: 36px minmax(0, 1fr) 20px;
+    gap: 12px;
+  }
+
+  .services-page-cta {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-top: 64px;
+    padding: 24px;
+  }
+}
