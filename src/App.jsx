@@ -9,6 +9,7 @@ import Footer from "./footer";
 import AboutPage from "./Pages/AboutPage";
 import ServicesPage from "./Pages/ServicesPage";
 import ContactPage from "./Pages/ContactPage";
+import Contact from "./Contact";
 
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
                 <div id="about"><About /></div>
                 <div id="services"><Services /></div>
                 <Projects />
+                <Contact />
               </>
             }
           />

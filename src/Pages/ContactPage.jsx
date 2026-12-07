@@ -1,14 +1,28 @@
 import { useState } from "react";
+import { sendContactMessage } from "../api/contactClient";
 import "./ContactPage.css";
 
 function ContactPage() {
   const [notice, setNotice] = useState("");
+  const [isSending, setIsSending] = useState(false);
 
-  function handleSubmit(event) {
+  async function handleSubmit(event) {
     event.preventDefault();
-    setNotice(
-      "This contact form is not connected to a message service yet, so your message was not sent.",
-    );
+    setNotice("Sending...");
+    setIsSending(true);
+
+    const form = event.currentTarget;
+    const formData = new FormData(form);
+
+    try {
+      await sendContactMessage(Object.fromEntries(formData));
+      setNotice("Message sent successfully!");
+      form.reset();
+    } catch (error) {
+      setNotice(error.message || "Something went wrong. Please try again.");
+    } finally {
+      setIsSending(false);
+    }
   }
 
   return (
@@ -61,7 +75,9 @@ function ContactPage() {
             rows="5"
           />
 
-          <button type="submit">Send message <span aria-hidden="true">→</span></button>
+          <button disabled={isSending} type="submit">
+            {isSending ? "Sending..." : "Send message"} <span aria-hidden="true">→</span>
+          </button>
           <p className="contact-page-notice" aria-live="polite">
             {notice}
           </p>
